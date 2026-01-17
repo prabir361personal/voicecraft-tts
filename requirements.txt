@@ -1,0 +1,40 @@
+# =============================================================================
+# Premium Multilingual Text-to-Speech System
+# Production-Grade Dependencies
+# =============================================================================
+
+# Core TTS Engines
+# Edge TTS (Microsoft) - Multiple Voices, Fast
+edge-tts>=6.1.0
+
+# MMS-TTS (Facebook) - Natural AI Voice
+transformers>=4.40.0
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Audio Processing & Playback
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24.0
+scipy>=1.10.0
+librosa>=0.10.0
+
+# GUI Framework (Modern, Professional Look)
+customtkinter>=5.2.0
+pillow>=10.0.0
+
+# Language Detection
+langdetect>=1.0.9
+
+# Configuration & Logging
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Progress & Threading
+tqdm>=4.65.0
+
+# Optional: For faster CPU inference
+onnxruntime>=1.16.0
+
+# Optional: Piper TTS for ultra-fast CPU inference (English)
+piper-tts>=1.2.0
